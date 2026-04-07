@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_root">#000000</color>
+    <color name="black_surface">#0D0D0D</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="white_primary">#FFFFFF</color>
+    <color name="gray_secondary">#B0B0B0</color>
+    <color name="green_badge">#1A2E1A</color>
+</resources>
